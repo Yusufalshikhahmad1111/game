@@ -133,3 +133,14 @@ forest green / olive / earth brown / gold / clay / ivory
 ## ملاحظات الملكية
 
 هذا تنفيذ Roblox أصلي مستوحى من بنية ألعاب السيطرة على الأراضي في هذا النوع، ولا يعتمد على source code خاص أو assets خاصة بلعبة أخرى.
+
+---
+
+## Copyright & Attribution
+
+© 2026 **Yusuf Al Shikh Ahmad**. All rights reserved for the original WorldDominion source code, game systems, architecture, UI, gameplay design, tests, and documentation created in this repository.
+
+**Roblox** and related Roblox trademarks, platform technology, and services are property of Roblox Corporation. Any third-party assets or dependencies, if present, remain subject to their respective owners' rights and licenses.
+
+Unless a separate license is explicitly provided, GitHub publication does not grant permission to copy, redistribute, modify, or commercially reuse the author's original work.
+
